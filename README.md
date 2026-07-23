@@ -87,12 +87,21 @@ Features
 
 ---
 
-## 💄 Blush Bar Miami
+## 💄 Nomics Ai LMM Blockchain System
 
-Luxury Beauty Salon Website
+Web application link 
 
-🔗 https://www.blushbarmiami.com/
+🔗 http://64.23.166.88:4175/
+Features
 
+- Live Chatting
+- Admin Dashboard
+- MetaMask and All blockchain wallets integrations
+- PayPal
+- Role Management
+- API Integrations
+- Socket io
+- Token Watchlist
 ---
 
 # 📊 GitHub Stats
