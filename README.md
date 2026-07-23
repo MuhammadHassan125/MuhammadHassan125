@@ -1,16 +1,152 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**MuhammadHassan125/MuhammadHassan125** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Muhammad Hassan
 
-Here are some ideas to get you started:
+### Full-Stack MERN Developer | React • Next.js • Node.js • TypeScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building scalable SaaS platforms, AI-powered applications, dashboards, and modern web experiences.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge)](https://techneofest.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge)](https://www.linkedin.com/in/muhammad-hassan-0a3b16272/)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge)](mailto:hassanalirajput2004@gmail.com)
+
+</div>
+
+---
+
+# 👨‍💻 About Me
+
+- 🚀 4+ years building production web applications
+- ⚡ React.js | Next.js | Node.js | TypeScript
+- 🤖 AI Integrations & Automation
+- 💳 Stripe & PayPal Integrations
+- 📊 Admin Dashboards & SaaS Platforms
+- 🌍 Open to Remote & Freelance Opportunities
+
+---
+
+# 🛠 Tech Stack
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,html,css" />
+</p>
+
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql" />
+</p>
+
+### DevOps & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,git,github,postman,linux,vscode" />
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+## 🌟 MyCareerMap AI
+
+AI-powered Career Platform
+
+- AI Integrations
+- Stripe Payments
+- Role Based Dashboard
+- Secure REST APIs
+
+🔗 https://mycareermap.ai
+
+---
+
+## 🚴 Lauf Cycles
+
+High-performance Next.js Website
+
+🔗 https://www.laufcycles.com/
+
+---
+
+## 💊 SENAI Dashboard
+
+Healthcare Management Platform
+
+Features
+
+- Appointment Booking
+- Admin Dashboard
+- Stripe
+- PayPal
+- Role Management
+- API Integrations
+
+🔗 https://senai-dashboard.vercel.app/
+
+---
+
+## 💄 Blush Bar Miami
+
+Luxury Beauty Salon Website
+
+🔗 https://www.blushbarmiami.com/
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=MuhammadHassan125&show_icons=true&theme=tokyonight"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadHassan125&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=MuhammadHassan125&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=MuhammadHassan125&theme=tokyonight&column=4"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadHassan125&theme=tokyo-night"/>
+
+</p>
+
+---
+
+# 📫 Let's Connect
+
+📧 Email
+
+**hassanalirajput2004@gmail.com**
+
+🌐 Portfolio
+
+https://techneofest.com
+
+💼 LinkedIn
+
+https://www.linkedin.com/in/muhammad-hassan-0a3b16272/
